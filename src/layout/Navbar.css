@@ -1,0 +1,60 @@
+/* NAVBAR MAIN */
+.navbar {
+  height: 80px;                 /* figma प्रमाणे मोठी height */
+  background: #bedbbc;           /* EXACT figma bg */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 70px;
+}
+
+/* LOGO */
+.logo {
+  height: 80px;                  /* logo size वाढवली */
+  width: auto;
+  margin: 0px;
+  padding: 0px;
+}
+
+/* CENTER MENU */
+.nav-center {
+  display: flex;
+  gap: 55px;                     /* figma spacing */
+}
+
+.nav-center a {
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 500;
+  color: #000;
+}
+
+/* RIGHT SIDE BUTTONS */
+.nav-right {
+  display: flex;
+  gap: 20px;
+}
+
+/* LOGIN BUTTON (outline) */
+.btn-outline {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #FFA500;           /* figma orange */
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* SIGN IN BUTTON (filled) */
+.btn-fill {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #FFA500;           /* figma orange */
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}

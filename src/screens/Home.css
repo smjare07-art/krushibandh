@@ -1,0 +1,240 @@
+/* ================= COMMON ================= */
+.home-page {
+  font-family: Arial, sans-serif;
+  color: #222222;
+}
+
+.container {
+  width: min(1120px, 100% - 32px);
+  margin: 0 auto;
+}
+
+/* ================= TOP BG ================= */
+.top-bg {
+  background: #EAF5E9; /* figma */
+  padding: 40px 0 60px;
+}
+
+/* ================= HERO ================= */
+.hero-section {
+  text-align: center;
+}
+
+.hero-image {
+  width: 100%;
+  border-radius: 24px;
+}
+
+.slider-dots {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #CFCFCF;
+  border-radius: 50%;
+}
+
+.dot.active {
+  width: 16px;
+  background: #222222;
+}
+
+/* ================= TRUST ================= */
+.trust-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  gap: 40px;
+}
+
+.trust-left h1 {
+  font-size: 32px;
+  line-height: 1.25;
+}
+
+.trust-desc {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #555555;
+}
+
+.read-more-btn {
+  margin-top: 20px;
+  padding: 10px 24px;
+  border-radius: 20px;
+  border: none;
+  background: #FFA500; /* figma orange */
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.trust-right {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.primary-pill {
+  padding: 12px 30px;
+  border-radius: 24px;
+  border: none;
+  background: #FFA500; /* figma orange */
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ================= ENERGY ================= */
+.energy-section {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.energy-image {
+  width: 100%;
+  border-radius: 28px;
+}
+
+.energy-right h2 {
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+.energy-text {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 10px;
+  color: #555555;
+}
+
+/* ================= WE FOCUS ON ================= */
+.focus-section {
+  padding: 90px 0;
+  text-align: center;
+  background: #ffffff;
+}
+
+.focus-title {
+  font-size: 28px;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+}
+
+.focus-underline {
+  display: block;
+  width: 200px;
+  height: 4px;
+  background: #1C7B3C; /* figma green */
+  margin: 10px auto 0;
+}
+
+.focus-section .chart-box {
+  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.focus-section .chart-box img {
+  width: 750px;
+  height: auto;
+  max-width: 90%;
+}
+
+/* ================= TESTIMONIAL ================= */
+.testimonial-wrapper {
+  background: #DFF3E3; /* figma soft green */
+  padding: 70px 0 90px;
+}
+
+.testimonial-heading {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 50px;
+}
+
+.testimonial-content {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.quote-card {
+  background: #ffffff;
+  width: 320px;
+  padding: 24px;
+  border-radius: 18px;
+  font-size: 14px;
+}
+
+.quote-card h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.quote-card span {
+  display: block;
+  margin-top: 10px;
+  font-size: 13px;
+  color: #555555;
+}
+
+.quote-card.active {
+  border: 2px solid #7B3DF0; /* figma highlight */
+}
+
+/* ================= BOTTOM STRIP ================= */
+.bottom-strip {
+  height: 160px;
+  background: #DEDEDE;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .trust-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .trust-left h1 {
+    font-size: 22px;
+  }
+
+  .trust-right {
+    flex-direction: row;
+    gap: 12px;
+    margin-top: 10px;
+  }
+
+  .energy-section {
+    grid-template-columns: 1fr;
+  }
+
+  .energy-right h2 {
+    font-size: 20px;
+  }
+
+  .focus-title {
+    font-size: 20px;
+  }
+
+  .testimonial-heading {
+    font-size: 20px;
+  }
+
+  .bottom-strip {
+    height: 100px;
+  }
+}
